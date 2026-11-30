@@ -12,7 +12,14 @@
   "template_entry": true,
   "title": "别让复活协议先考你一遍记忆力",
   "updated_at": "2026-11-02",
-  "status": "editorial_review",
+  "status": "editorial_adopted",
+  "research_article": {
+    "channel": "研究院",
+    "author": "许昕",
+    "slug": "problem149-project-handoff",
+    "manuscript_date": "2026-11-02",
+    "adopted_at": "2026-11-30"
+  },
   "published": false,
   "closed_loop_ready": false,
   "effects_tested": false,
